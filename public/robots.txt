@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://au-vehicles.benrichardson.dev/sitemap.xml
